@@ -41,9 +41,9 @@
         document.getElementById('guideText').style.display = 'none';
         const player = document.getElementById('player');
         player.style.display = 'block';
-        player.src = 'https://youtube.com' + videoId + '?autoplay=1';
+        player.src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1';
       } else {
-        window.open('https://youtube.com' + encodeURIComponent(val), '_blank');
+        location.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(val);
       }
     }
 
